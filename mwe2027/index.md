@@ -7,7 +7,7 @@ layout: default
 
 **Colocated with:** <a href="https://2027.eacl.org" target="_blank">EACL-2027</a>, Athens, Greece
 
-**Date of the Workshop:** one full day between March 9–14, 2027 (Exact date TBA) <!--XX March, XX:XX-XX:XX-->
+**Date of the Workshop:** one full day, 14 March 2027 <!--XX March, XX:XX-XX:XX-->
 
 **Organised and sponsored by:**\
 The Special Interest Group on the Lexicon (<a href="http://www.siglex.org/" target="_blank">SIGLEX</a>) of the Association for Computational Linguistics (<a href="https://www.aclweb.org/portal/" target="_blank">ACL</a>) and SIGLEX's Multiword Expressions Section (<a href="https://multiword.org/organization/constitution.html" target="_blank">SIGLEX-MWE</a>).
@@ -33,11 +33,12 @@ The Special Interest Group on the Lexicon (<a href="http://www.siglex.org/" targ
 
 
 <!--* **December 8, 2026**: MWE 2027 workshop date confirmed (Workshop Date: March XX, 2027)-->
-* **November 12, 2026**: Second Call for Participation posted
-* **November 2, 2026**: Link to OpenReview posted
-* **October 6, 2026**: First Call for Participation posted
-* **October 3, 2026**: MWE 2027 proposal <a href="https://2027.eacl.org/program/workshops/" target="_blank">accepted to EACL 2027</a>
-* **September 16, 2026**: Organising committee formed
+* **18 November 2026**: MWE 2027 workshop date confirmed (14 March 2027)
+* **12 November 2026**: Second Call for Participation posted
+* **2 November 2026**: Link to OpenReview posted
+* **6 October 2026**: First Call for Participation posted
+* **3 October 2026**: MWE 2027 proposal <a href="https://2027.eacl.org/program/workshops/" target="_blank">accepted to EACL 2027</a>
+* **16 September 2026**: Organising committee formed
 
 <!---
 * **May 25, 2025**: MWE-UD 2025 workshop
@@ -398,7 +399,7 @@ We encourage people to contribute memories about Gosse to <a href="https://www.c
 | Pre-reviewed (ARR) submission deadline    |  22 December 2026         |
 | Notification of acceptance | TBA (January 2027)  <!--12 January 2027?-->            |
 | Camera-ready papers due    | 19 January 2027             |
-| Workshop                   | one full day between 9–14 March 2027 (Exact date TBA)        |
+| Workshop                   | one full day, 14 March 2027 <!--between 9–14 March 2027 (Exact date TBA)-->        |
 
 All deadlines are at 23:59 UTC-12 (Anywhere on Earth).
 
