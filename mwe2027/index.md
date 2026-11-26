@@ -33,6 +33,8 @@ The Special Interest Group on the Lexicon (<a href="http://www.siglex.org/" targ
 
 
 <!--* **December 8, 2026**: MWE 2027 workshop date confirmed (Workshop Date: March XX, 2027)-->
+* **26 November 2026**: Submission deadline extended from ~~1 December 2026~~ to 15 December 2026 (final deadline)
+* **24 November 2026**: Keynote speaker confirmed - <a href="https://www.ilsp.gr/en/members/giouli-voula-2/" target="_blank">Voula Giouli</a>, Institute for Language and Speech Processing at ATHENA Research Centre and Aristotle University of Thessaloniki (Greece)
 * **18 November 2026**: MWE 2027 workshop date confirmed (14 March 2027)
 * **12 November 2026**: Second Call for Participation posted
 * **2 November 2026**: Link to OpenReview posted
@@ -80,6 +82,7 @@ The Special Interest Group on the Lexicon (<a href="http://www.siglex.org/" targ
 - [Paper Submission and Templates](#instructions)
 - [In Memoriam](#inmemoriam)
 - [Important Dates](#dates)
+- [Keynote Speaker](#keynote)
 - [Organizing Committee](#organizers)
 - [Program Committee](#committee)
 - [Sponsors and Support](#sponsors)
@@ -395,13 +398,20 @@ We encourage people to contribute memories about Gosse to <a href="https://www.c
 
 | What                       | When                       |
 | -------------------------- | -------------------------- |
-| Direct Submission deadline  | 1 December 2026 <!--Can be extended to 8 December 2027-->           |
-| Pre-reviewed (ARR) submission deadline    |  22 December 2026         |
-| Notification of acceptance | TBA (January 2027)  <!--12 January 2027?-->            |
-| Camera-ready papers due    | 19 January 2027             |
+| Direct Submission deadline  | ~~1 December 2026~~ Extended to 15 December 2026 (final deadline) <!--Can be extended to 8 December 2027-->           |
+| Pre-reviewed (ARR) submission deadline    |  ~~22 December 2026~~ Extended to 14 January 2027         |
+| Notification of acceptance | ~~TBA (January 2027)~~ 22 January 2027  <!--12 January 2027?-->            |
+| Camera-ready papers due    | ~~19 January 2027~~ Extended to 29 January 2027             |
 | Workshop                   | one full day, 14 March 2027 <!--between 9–14 March 2027 (Exact date TBA)-->        |
 
 All deadlines are at 23:59 UTC-12 (Anywhere on Earth).
+
+-----
+### <a name="keynote"> Keynote Speaker: Voula Giouli </a>
+
+The program committee is pleased to announce the keynote speaker for SIGLEX-MWE@EACL 2027: <a href="https://www.ilsp.gr/en/members/giouli-voula-2/" target="_blank">Voula Giouli</a> from the Institute for Language and Speech Processing at ATHENA Research Centre and Aristotle University of Thessaloniki (Greece).
+
+More details TBA.
 
 -----
 
@@ -456,7 +466,12 @@ All deadlines are at 23:59 UTC-12 (Anywhere on Earth).
 | Gaël Dias | Université de Caen Normandie |
 | Verginica Barbu Mititelu | Romanian Academy Research Institute for Artificial Intelligence |
 | Mehrdad Farahmand | Calibrion AI |
-
+| Maria Todorova | Institute for Bulgarian Language |
+| Kaja Dobrovoljc Zor | Jožef Stefan Institute |
+| Olha Kanishcheva | Ruprecht-Karls-Universität Heidelberg |
+| Takuya Nakamura | Université Paris-Saclay |
+| Svetlozara Leseva | Bulgarian Academy of Sciences |
+| Carole Tiberius | Leiden University |
 
 <!--
 |	Abigail Walsh |	 Dublin City University|	
