@@ -74,7 +74,7 @@ The Special Interest Group on the Lexicon (<a href="http://www.siglex.org/" targ
     Contents on this page
   </summary>
 <!-- - [Proceedings and video recording](#proceedings-video) -->
-<!-- - [Program](#program) -->
+- [Program](#program)
 - [Registration](#registration)
 - [Description](#description)
 <!-- - [Shared tasks](#sharedtasks) -->
@@ -103,6 +103,54 @@ The recordings are available [here](https://drive.google.com/file/d/1PokEhDF2wWd
 
 -----
 -->
+
+### <a name="program"> Program </a>
+
+The program below is preliminary and will be updated with more information after the submission deadline and the reviewing process.
+
+<table class="program">
+  <tr>
+    <th>Time</th>
+    <th>Session</th>
+  </tr>
+
+  <tr><th>09:00–09:15</th><th><i>Welcome and Introduction to 23rd MWE Workshop</I></th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+
+  <tr><th>09:15–09:45</th><th><i>Session 1</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+
+  <tr><th>09:45–10:30</th><th>Poster session</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+
+  <tr><th>10:30–11:00</th><th>Morning break</th></tr>
+
+  <tr><th>11:00–11:45</th><th>Session 2</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+
+  <tr><th>11:45–12:30</th><th>Session 3</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+  
+  <tr><th>12:30–13:30</th><th>Lunch Break</th></tr>
+  
+  <tr><th>13:30–14:15</th><th>Session 4</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+  
+  <tr><th>14:15–15:30</th><th>Session 5</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+  
+  <tr><th>15:30–16:00</th><th>Afternoon break</th></tr>
+  
+  <tr><th>16:00–16:45</th><th>Session 5</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+  	  
+  <tr><th>16:45–17:15</th><th>Community discussion</th></tr>
+  <tr><td></td><td>Session chair: TBA</td></tr>
+    
+  <tr><th>17:15–17:30</th><th>Concluding remarks</th></tr>
+    
+</table>
+
 
 <!--
 ### <a name="program"> Program </a>
