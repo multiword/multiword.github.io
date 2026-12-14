@@ -142,7 +142,7 @@ The program below is preliminary and will be updated with more information after
   
   <tr><th>15:30–16:00</th><th>Afternoon break</th></tr>
   
-  <tr><th>16:00–16:45</th><th>Session 5</th></tr>
+  <tr><th>16:00–16:45</th><th>Session 6</th></tr>
   <tr><td></td><td>Session chair: TBA</td></tr>
   	  
   <tr><th>16:45–17:15</th><th>Community discussion</th></tr>
