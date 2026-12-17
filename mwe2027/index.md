@@ -84,6 +84,7 @@ The Special Interest Group on the Lexicon (<a href="http://www.siglex.org/" targ
 - [In Memoriam](#inmemoriam)
 - [Important Dates](#dates)
 - [Keynote Speaker](#keynote)
+- [Best Paper Award](#bestpaperaward)
 - [Organizing Committee](#organizers)
 - [Program Committee](#committee)
 - [Sponsors and Support](#sponsors)
@@ -260,6 +261,11 @@ The program committee is pleased to announce the keynote speaker for SIGLEX-MWE@
 More details TBA.
 
 -----
+### <a name="bestpaperaward"> Best Paper Award </a>
+The *Best Paper Award for the 23rd Workshop on Multiword Expressions* will be presented at the end of the workshop. The decision will be made by the Organizing Committee based on reviewer evaluations and recommendations.
+
+
+-----
 
 ### <a name="organizers"> Organizing Committee (Listed alphabetically)</a>
 
@@ -275,7 +281,7 @@ More details TBA.
 
 ### <a name="committee"> Program Committee </a>
 
-(Currently still being updated...)
+<!--(Currently still being updated...)-->
 
 | Agata Savary | Université Paris-Saclay, France |
 | Aline Villavicencio | University of Sheffield, UK |
@@ -318,6 +324,8 @@ More details TBA.
 | Takuya Nakamura | Université Paris-Saclay |
 | Svetlozara Leseva | Bulgarian Academy of Sciences |
 | Carole Tiberius | Leiden University |
+| Eva Pettersson | Uppsala University |
+
 
 -----
 
@@ -326,6 +334,9 @@ More details TBA.
 <div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
     <div style="width: 24%; margin: 1%;">
         <a href="https://siglex.org/"><img src="siglex.png" alt="ACL SIGLEX" style="width: 100%; height: auto;"></a>
+    </div>
+	<div style="width: 24%; margin: 1%;">
+        <a href="https://www.clarin.eu/"><img src="clarin__logo-landscape.png" alt="CLARIN" style="width: 100%; height: auto;"></a>
     </div>
   <!-- <div style="width: 24%; margin: 1%;">
         <a href="https://unidive.lisn.upsaclay.fr/"><img src="unidive_logo.png" alt="Unidive" style="width: 100%; height: auto;"></a>
