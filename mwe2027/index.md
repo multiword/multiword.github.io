@@ -333,10 +333,10 @@ The *Best Paper Award for the 23rd Workshop on Multiword Expressions* will be pr
 
 <div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
     <div style="width: 24%; margin: 1%;">
-        <a href="https://siglex.org/"><img src="siglex.png" alt="ACL SIGLEX" style="width: 100%; height: auto;"></a>
+        <a href="https://siglex.org/" target="_blank"><img src="siglex.png" alt="ACL SIGLEX" style="width: 100%; height: auto;"></a>
     </div>
 	<div style="width: 24%; margin: 1%;">
-        <a href="https://www.clarin.eu/"><img src="clarin__logo-landscape.png" alt="CLARIN" style="width: 100%; height: auto;"></a>
+        <a href="https://www.clarin.eu/" target="_blank"><img src="clarin__logo-landscape.png" alt="CLARIN" style="width: 100%; height: auto;"></a>
     </div>
   <!-- <div style="width: 24%; margin: 1%;">
         <a href="https://unidive.lisn.upsaclay.fr/"><img src="unidive_logo.png" alt="Unidive" style="width: 100%; height: auto;"></a>
