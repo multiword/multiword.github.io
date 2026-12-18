@@ -289,7 +289,6 @@ In alphabetical order (by surname):
 In no particular order:
 
 | Agata Savary | Université Paris-Saclay, France |
-<!--| Aline Villavicencio | University of Sheffield, UK |-->
 | Ashwini Vaydia | IIT Delhi |
 | Beata Trawinski | Leibniz Institute for the German Language (IDS), Mannheim|
 | Gražina Korvel | Vilnius University |
@@ -330,7 +329,6 @@ In no particular order:
 | Svetlozara Leseva | Bulgarian Academy of Sciences |
 | Carole Tiberius | Leiden University |
 | Eva Pettersson | Uppsala University |
-
 
 -----
 
