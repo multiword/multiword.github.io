@@ -33,6 +33,7 @@ The Special Interest Group on the Lexicon (<a href="http://www.siglex.org/" targ
 
 
 <!--* **December 8, 2026**: MWE 2027 workshop date confirmed (Workshop Date: March XX, 2027)-->
+* **15 December 2026**: Submissions closed; start of reviewing phase
 * **26 November 2026**: Submission deadline extended from ~~1 December 2026~~ to 15 December 2026 (final deadline)
 * **24 November 2026**: Keynote speaker confirmed - <a href="https://www.ilsp.gr/en/members/giouli-voula-2/" target="_blank">Voula Giouli</a>, Institute for Language and Speech Processing at ATHENA Research Centre and Aristotle University of Thessaloniki (Greece)
 * **18 November 2026**: MWE 2027 workshop date confirmed (14 March 2027)
@@ -219,7 +220,7 @@ The workshop invites two types of submissions:
 <!--Papers should be submitted via the [workshop's submission page](https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/MWE).-->
 
 
-Papers should be submitted via the workshop's <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/MWE" target="_blank">submission page</a> (or <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/MWE_ARR_Commitment" target="_blank">here</a> for ARR Commitment). Please choose the appropriate submission format (archival/system/non-archival). Archival papers with existing reviews will also be accepted through the ACL Rolling Review. Submissions must follow the <a href="https://github.com/acl-org/acl-style-files" target="_blank">ACL stylesheet</a>.
+Papers should be submitted via the workshop's <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/MWE" target="_blank">submission page</a> (or <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/MWE_ARR_Commitment" target="_blank">here</a> for ARR Commitment). Please choose the appropriate submission format (archival/system/non-archival). Archival papers with existing reviews will also be accepted through the ACL Rolling Review. ,Submissions must follow the <a href="https://github.com/acl-org/acl-style-files" target="_blank">ACL stylesheet</a>.
 
 Authors are encouraged, wherever relevant, to adopt the <a href="https://gitlab.com/parseme/pmwe/-/blob/master/Conventions-for-MWE-examples/PMWE_series_conventions_for_multilingual_examples.pdf" target="_blank">conventions on citing, glossing and translating multilingual examples of MWEs</a> promoted by the editors of the <a href="https://langsci-press.org/catalog/series/pmwe" target="_blank">Phraseology and Multiword Expressions book series</a> published by Language Science Press.
 
@@ -267,7 +268,9 @@ The *Best Paper Award for the 23rd Workshop on Multiword Expressions* will be pr
 
 -----
 
-### <a name="organizers"> Organizing Committee (Listed alphabetically)</a>
+### <a name="organizers"> Organizing Committee</a>
+
+In alphabetical order (by surname):
 
 <table>
   <tr><td>Patricia Chiril  </td><td style="padding-left: 20px;">Télécom Paris, Institut Polytechnique de Paris, France</td></tr>
@@ -283,8 +286,10 @@ The *Best Paper Award for the 23rd Workshop on Multiword Expressions* will be pr
 
 <!--(Currently still being updated...)-->
 
+In no particular order:
+
 | Agata Savary | Université Paris-Saclay, France |
-| Aline Villavicencio | University of Sheffield, UK |
+<!--| Aline Villavicencio | University of Sheffield, UK |-->
 | Ashwini Vaydia | IIT Delhi |
 | Beata Trawinski | Leibniz Institute for the German Language (IDS), Mannheim|
 | Gražina Korvel | Vilnius University |
